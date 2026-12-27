@@ -1,0 +1,6 @@
+{
+  "name": "Agent Activity",
+  "description": "Insurance agent activity pipeline tracker from Namer Call to Accepted Policy with cloud sync and admin monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

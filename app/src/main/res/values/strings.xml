@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Agent Activity</string>
+    <string name="home_title_sinhala">නියෝජිතයින්ගේ ඇක්ටිවිටි</string>
+    <string name="home_subtitle">Insurance Activity Pipeline</string>
+    <string name="stage_namer_call">Namer Call</string>
+    <string name="stage_called">Called</string>
+    <string name="stage_appointments">Appointments</string>
+    <string name="stage_visited">Visited</string>
+    <string name="stage_quotations">Quotations</string>
+    <string name="stage_proposal">Proposal</string>
+    <string name="stage_follow_up">Follow Up</string>
+    <string name="stage_accepted">Accepted</string>
+    <string name="admin_panel_title">Admin &amp; Alerts</string>
+    <string name="local_mode_banner">On-device mode: Cloud sync and multi-device admin monitoring require Firebase.</string>
+    <string name="search_customer_hint">නම හෝ අංකය (NC-0001) සොයන්න</string>
+    <string name="no_records_yet">තවමත් වාර්තා නොමැත</string>
+    <string name="add_first_record">පළමු වාර්තාව එක් කිරීමට + බොත්තම ඔබන්න.</string>
+</resources>
